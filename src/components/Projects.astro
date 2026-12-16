@@ -1,0 +1,84 @@
+---
+import { waLink } from '@/config';
+---
+
+<section id="proyectos" class="sec-top relative overflow-x-clip py-20 sm:py-40" aria-label="Proyectos">
+  <div class="relative mx-auto max-w-6xl px-5 sm:px-8">
+    <div class="mx-auto max-w-2xl text-center" data-reveal-group>
+      <h2 class="text-balance font-heading text-3xl font-bold tracking-tight text-gainsboro sm:text-5xl" data-reveal>
+        Un proyecto real, no una maqueta
+      </h2>
+      <p class="mx-auto mt-6 max-w-xl text-lg text-silver" data-reveal>
+        Así de cuidamos cada entrega. Este es el primero de los que vamos a ir mostrando aquí.
+      </p>
+    </div>
+
+    <div class="mt-14" data-reveal-group>
+      <a
+        href="https://flexfitness-web.onrender.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group block overflow-hidden rounded-2xl border border-gray/25 bg-obsidian/55 hover:border-amber/50"
+        data-reveal
+      >
+        <div class="overflow-hidden border-b border-gray/25">
+          <img
+            src="/img/proyectos/flexfitness.jpg"
+            alt="Interfaz de FlexFitness, plataforma de entrenamiento para gimnasios."
+            loading="lazy"
+            width="1600"
+            height="900"
+            class="aspect-video w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+          />
+        </div>
+        <div class="flex flex-col gap-3 p-8 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h3 class="font-heading text-xl font-semibold text-gainsboro">FlexFitness</h3>
+            <p class="mt-2 max-w-xl text-sm leading-relaxed text-silver">
+              Plataforma para gimnasios: check-ins, rachas, rutinas y seguimiento InBody. Construida para un
+              cliente real.
+            </p>
+          </div>
+          <span class="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-amber">
+            Ver en vivo
+            <svg
+              class="transition-transform duration-300 group-hover:translate-x-1"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+        </div>
+      </a>
+    </div>
+
+    <div class="mt-10 text-center">
+      <a
+        href={waLink('Hola OptiSain, vi el proyecto de FlexFitness y quiero cotizar algo parecido.')}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-silver hover:text-gainsboro"
+      >
+        Cotiza algo así para tu negocio
+        <svg
+          class="transition-transform duration-300 group-hover:translate-x-1"
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>

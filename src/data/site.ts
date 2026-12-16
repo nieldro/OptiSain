@@ -79,6 +79,7 @@ export const navLinks = [
   { href: '#planes', label: 'Planes' },
   { href: '#como-trabajamos', label: 'Cómo trabajamos' },
   { href: '#por-que-optisain', label: 'Por qué OptiSain' },
+  { href: '#proyectos', label: 'Proyectos' },
   { href: '#preguntas', label: 'Preguntas' },
   { href: '#contacto', label: 'Contacto' },
 ];
